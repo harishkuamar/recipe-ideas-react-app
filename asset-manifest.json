@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/recipe-ideas-react-app/static/css/main.fe9f3ff7.css",
+    "main.js": "/recipe-ideas-react-app/static/js/main.2eb90c5a.js",
+    "index.html": "/recipe-ideas-react-app/index.html",
+    "main.fe9f3ff7.css.map": "/recipe-ideas-react-app/static/css/main.fe9f3ff7.css.map",
+    "main.2eb90c5a.js.map": "/recipe-ideas-react-app/static/js/main.2eb90c5a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fe9f3ff7.css",
+    "static/js/main.2eb90c5a.js"
+  ]
+}
